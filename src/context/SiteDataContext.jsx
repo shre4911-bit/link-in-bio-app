@@ -1,7 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { initialSiteData } from '../data/siteData.js'
 
-const STORAGE_KEY = 'little-links-site-data'
+const STORAGE_KEY = 'little-links-site-data-v2'
 const SiteDataContext = createContext(null)
 
 export function SiteDataProvider({ children }) {

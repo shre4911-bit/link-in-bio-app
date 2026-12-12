@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router-dom'
+import { Link, Route, Routes } from 'react-router-dom'
 import { SiteDataProvider } from './context/SiteDataContext.jsx'
 import CategoryPage from './pages/CategoryPage.jsx'
 import EditorPage from './pages/EditorPage.jsx'
@@ -11,7 +11,7 @@ function NotFoundPage() {
         <span className="not-found-mark">404</span>
         <h1>This page wandered off.</h1>
         <p>There’s nothing at this address, but there’s plenty to explore.</p>
-        <a className="button-primary" href="/">Back to my links</a>
+        <Link className="button-primary" to="/">Back to my links</Link>
       </div>
     </main>
   )

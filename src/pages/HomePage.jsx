@@ -14,7 +14,7 @@ export default function HomePage() {
       <div className="home-shell">
         <ProfileHeader profile={siteData.profile} socials={siteData.socials} />
         <section className="category-list" aria-label="Explore">
-          <div className="section-eyebrow"><span /> A LITTLE BIT OF EVERYTHING</div>
+          <div className="section-eyebrow"><span /> MIA'S CURATED SHOPPING LIST</div>
           {siteData.categories.map((category, index) => <CategoryCard key={category.slug} category={category} index={index} />)}
         </section>
         <SiteFooter />
