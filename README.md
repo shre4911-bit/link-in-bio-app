@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Create a production build with `npm run build`.
+The development server opens the source app at `/app.html`. Create a production build with `npm run build`; the build also refreshes the static files served by GitHub Pages.
 
 ## Customize
 
